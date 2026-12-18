@@ -1,0 +1,17 @@
+// SftMask/DLL 7.0 - DateTime sample
+#include <windows.h>
+#include "resource.h"
+
+IDI_APP                 ICON                    "Res\\app.ico"
+
+IDD_MAIN DIALOGEX 0, 0, 320, 115
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "SftMask/DLL - Date and Date/Time Input"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_DATE,"SftMaskControl70",WS_TABSTOP | WS_VISIBLE,10,12,200,14
+    LTEXT           "Click the dropdown button or press F4 to pick the date from a calendar; an empty field defaults to today.",IDC_STATIC,10,31,300,18
+    CONTROL         "",IDC_DATETIME,"SftMaskControl70",WS_TABSTOP | WS_VISIBLE,10,55,200,14
+    LTEXT           "Up-down buttons change the selected field; Tab moves between fields.",IDC_STATIC,10,74,300,18
+    PUSHBUTTON      "Close",IDCANCEL,266,95,44,14
+END

@@ -1,0 +1,21 @@
+// SftMask/DLL 7.0 - DataEntry sample
+#include <windows.h>
+#include "resource.h"
+
+IDI_APP                 ICON                    "Res\\app.ico"
+
+IDD_MAIN DIALOGEX 0, 0, 400, 150
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "SftMask/DLL - Data Entry"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_IPADDRESS,"SftMaskControl70",WS_TABSTOP | WS_VISIBLE,10,12,200,14
+    LTEXT           "Up-down buttons change each part (0 - 255); Tab moves between parts.",IDC_STATIC,220,13,170,18
+    CONTROL         "",IDC_PASSWORD,"SftMaskControl70",WS_TABSTOP | WS_VISIBLE,10,38,200,14
+    LTEXT           "Input is hidden; up to 16 characters.",IDC_STATIC,220,39,170,18
+    CONTROL         "",IDC_PHONE,"SftMaskControl70",WS_TABSTOP | WS_VISIBLE,10,64,200,14
+    LTEXT           "Area code cannot start with 0 or 1.",IDC_STATIC,220,65,170,18
+    CONTROL         "",IDC_PATH,"SftMaskControl70",WS_TABSTOP | WS_VISIBLE,10,90,380,14
+    LTEXT           "Type a path - matching files and folders are suggested; the ... button opens the list.",IDC_STATIC,10,108,380,10
+    PUSHBUTTON      "Close",IDCANCEL,346,128,44,14
+END

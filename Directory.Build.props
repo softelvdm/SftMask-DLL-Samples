@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <SftMaskDLLDir Condition="'$(SftMaskDLLDir)' == ''">$(MSBuildProgramFiles32)\Softelvdm\SftMask DLL 7.0</SftMaskDLLDir>
+  </PropertyGroup>
+</Project>
