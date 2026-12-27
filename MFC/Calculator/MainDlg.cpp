@@ -64,6 +64,15 @@ BOOL CMainDlg::OnInitDialog()
     return TRUE;
 }
 
+LRESULT CMainDlg::WindowProc(UINT message, WPARAM wParam, LPARAM lParam)
+{
+    // SftDarkMode handles WM_CTLCOLOR*, WM_ERASEBKGND and other messages in dark mode
+    INT_PTR dmResult;
+    if (SftDarkMode_HandleDialogMessage(m_hWnd, message, wParam, lParam, &dmResult))
+        return dmResult;
+    return CDialog::WindowProc(message, wParam, lParam);
+}
+
 void CMainDlg::OnOK()
 {
     // Enter must not close the sample
